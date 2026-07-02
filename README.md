@@ -49,6 +49,3 @@ Every civilization needs a memory. Mega Friend OS is that memory — a living re
 
 This is version 0.0.1. The seed.
 
----
-
-*Built by Alex (Kapradina777) with Claude — July 2026*
