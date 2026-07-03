@@ -4,8 +4,8 @@ import subprocess, json, os, threading, urllib.request, datetime
 MEGAFRIEND_DIR = "/etc/megafriend"
 CONFIG_PATH = f"{MEGAFRIEND_DIR}/core/config.json"
 GIT = "/usr/bin/git"
-GITEA_PUSH = "http://alex970150:d667f56f0ad54eadefd8619df3a1c57aeae22f9b@10.0.2.2:3000/alex970150/progress.git"
-GITEA_PUSH_LOCAL = "http://alex970150:d667f56f0ad54eadefd8619df3a1c57aeae22f9b@localhost:3000/alex970150/progress.git"
+GITEA_PUSH = "http://alex970150:022e31b04d04e8b92334111dddc0ff69d2d24040@10.0.2.2:3000/alex970150/progress.git"
+GITEA_PUSH_LOCAL = "http://alex970150:022e31b04d04e8b92334111dddc0ff69d2d24040@localhost:3000/alex970150/progress.git"
 
 def get_gitea_log():
     for url in [
@@ -19,7 +19,7 @@ def get_gitea_log():
             continue
     return None
 
-GITEA_API_TOKEN = "d667f56f0ad54eadefd8619df3a1c57aeae22f9b"
+GITEA_API_TOKEN = "022e31b04d04e8b92334111dddc0ff69d2d24040"
 GITEA_USER = "alex970150"
 GITEA_REPO = "progress"
 GITEA_FILE = "progress/log.json"
